@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-gdpr-breaches"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR personal data breaches (Arts. 33 and 34) for Laravel for Rust: register, assess risk, notify the supervisory authority within 72 hours, phased notices, data subject communication, overdue checks"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches"
+keywords = ["laravel", "gdpr", "breach", "privacy", "incident"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
