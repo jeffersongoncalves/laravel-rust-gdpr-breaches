@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-gdpr-breaches](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-gdpr-breaches = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches" }
+laravel-rust-gdpr-breaches = "0.1"
 ```
 
 ```rust
