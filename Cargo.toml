@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-gdpr-breaches"
+name = "jeffersongoncalves-laravel-rust-gdpr-breaches"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "GDPR personal data breaches (Arts. 33 and 34) for Laravel for Rus
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-breaches"
 keywords = ["laravel", "gdpr", "breach", "privacy", "incident"]
+
+[lib]
+name = "laravel_rust_gdpr_breaches"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
